@@ -1,0 +1,6 @@
+{
+  "name": "SlideVibe - AI Educational Transformation Platform",
+  "description": "Transform learning materials, slides, and documents into interactive audio lessons, educational stories, rhythmic songs, and smart AI tutoring.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
